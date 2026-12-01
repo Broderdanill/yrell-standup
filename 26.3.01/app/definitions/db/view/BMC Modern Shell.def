@@ -1,0 +1,104 @@
+begin view definition
+   name           : com.yrell.standup:BMC Modern Shell
+   definition     : {
+   definition     :   "version": null,
+   definition     :   "lastUpdateTime": 1793710000000,
+   definition     :   "lastChangedBy": "ARSERVER",
+   definition     :   "owner": "com.yrell",
+   definition     :   "name": "com.yrell.standup:BMC Modern Shell",
+   definition     :   "tags": null,
+   definition     :   "description": "Yrell Standup native shell",
+   definition     :   "overlayGroupId": "1",
+   definition     :   "scope": "BUNDLE",
+   definition     :   "internal": false,
+   definition     :   "guid": "a54597cc-abde-5474-9d39-3945839a5b86",
+   definition     :   "layout": "{\"outlets\":[{\"name\":\"DEFAULT\",\"columns\":[{\"children\":[\"eab98923-1182-5d96-9943-42b16cd6bfa9\"]}]}]}",
+   definition     :   "inputParams": [],
+   definition     :   "outputParams": [],
+   definition     :   "componentDefinitions": [
+   definition     :     {
+   definition     :       "resourceType": "com.bmc.arsys.rx.services.view.domain.ContainerViewComponentDefinition",
+   definition     :       "lastUpdateTime": 1793354213487,
+   definition     :       "lastChangedBy": "ARSERVER",
+   definition     :       "owner": "com.yrell",
+   definition     :       "name": "eab98923-1182-5d96-9943-42b16cd6bfa9",
+   definition     :       "tags": null,
+   definition     :       "description": null,
+   definition     :       "overlayGroupId": "1",
+   definition     :       "internal": false,
+   definition     :       "guid": "eab98923-1182-5d96-9943-42b16cd6bfa9",
+   definition     :       "type": "rx-shell",
+   definition     :       "propertiesByName": {
+   definition     :         "allowAppSwitching": "true",
+   definition     :         "globalSearchCustomSearchState": null,
+   definition     :         "globalSearchDisabled": "true",
+   definition     :         "globalSearchUseDefault": "true",
+   definition     :         "globalSearchRecords": "[]"
+   definition     :       },
+   definition     :       "permissions": [
+   definition     :         {
+   definition     :           "ownerId": {
+   definition     :             "value": 0,
+   definition     :             "type": "GROUP",
+   definition     :             "name": "Public"
+   definition     :           },
+   definition     :           "type": "VISIBLE"
+   definition     :         }
+   definition     :       ],
+   definition     :       "layout": "{\"outlets\":[{\"name\":\"DEFAULT\",\"columns\":[{\"children\":[\"9c864ced-d5f1-5ef5-91a7-af592103ca6e\"]}]}]}",
+   definition     :       "componentDefinitions": [
+   definition     :         {
+   definition     :           "resourceType": "com.bmc.arsys.rx.services.view.domain.ViewComponentDefinition",
+   definition     :           "lastUpdateTime": 1793710000000,
+   definition     :           "lastChangedBy": "ARSERVER",
+   definition     :           "owner": "com.yrell",
+   definition     :           "name": "9c864ced-d5f1-5ef5-91a7-af592103ca6e",
+   definition     :           "tags": null,
+   definition     :           "description": null,
+   definition     :           "overlayGroupId": "1",
+   definition     :           "internal": false,
+   definition     :           "guid": "9c864ced-d5f1-5ef5-91a7-af592103ca6e",
+   definition     :           "type": "rx-shell-menu-item",
+   definition     :           "propertiesByName": {
+   definition     :             "menuItemIcon": null,
+   definition     :             "hidden": "false",
+   definition     :             "menuItemName": "Yrell Standup",
+   definition     :             "viewDefinitionName": "8ea87e1f-0ed9-5a72-9b38-7a7a34af10d7",
+   definition     :             "styles": null,
+   definition     :             "actionName": "rxShellNavigateToViewAction"
+   definition     :           },
+   definition     :           "permissions": [
+   definition     :             {
+   definition     :               "ownerId": {
+   definition     :                 "value": 0,
+   definition     :                 "type": "GROUP",
+   definition     :                 "name": "Public"
+   definition     :               },
+   definition     :               "type": "VISIBLE"
+   definition     :             }
+   definition     :           ]
+   definition     :         }
+   definition     :       ]
+   definition     :     }
+   definition     :   ],
+   definition     :   "permissions": [
+   definition     :     {
+   definition     :       "ownerId": {
+   definition     :         "value": 0,
+   definition     :         "type": "GROUP",
+   definition     :         "name": "Public"
+   definition     :       },
+   definition     :       "type": "VISIBLE"
+   definition     :     }
+   definition     :   ],
+   definition     :   "localizableStringsByComponentId": null,
+   definition     :   "overlayDescriptor": {
+   definition     :     "parentOverlayGroupId": null
+   definition     :   },
+   definition     :   "allowOverlay": false,
+   definition     :   "type": "SHELL",
+   definition     :   "styles": null,
+   definition     :   "targetViewDefinitionName": null,
+   definition     :   "targetExtensionContainerGuid": null
+   definition     : }
+end

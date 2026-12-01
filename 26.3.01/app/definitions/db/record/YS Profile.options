@@ -1,0 +1,4 @@
+IgnoreRuleExecution=false
+DuplicateDataActionType=MERGE
+Name=com.yrell.standup\:YS Profile
+ImportOrder=0

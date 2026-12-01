@@ -1,0 +1,200 @@
+begin container
+   name           : com.yrell.standup
+   type           : 2
+   num-references : 38
+   timestamp      : 1794830000
+   owner          : com.yrell
+   last-changed   : ARSERVER
+   export-version : 12
+   object-prop    : 5\90019\2\10\90016\4\1\1\90002\4\17\com.yrell.standup\90021\4\17\com.yrell.standup\90015\2\4\
+reference {
+   type           : 32839
+   datatype       : 1
+   value          : 2\2\
+}
+reference {
+   type           : 32839
+   datatype       : 1
+   value          : 2\2\
+}
+reference {
+   type           : 32847
+   datatype       : 1
+   value          : 0\
+}
+reference {
+   type           : 14
+   datatype       : 1
+   value          : 4\25\com.yrell.standup:YS Team\
+}
+reference {
+   type           : 32833
+   datatype       : 1
+   value          : 0\
+}
+reference {
+   type           : 32841
+   datatype       : 1
+   value          : 4\4\379;\
+}
+reference {
+   type           : 32842
+   datatype       : 1
+   value          : 2\128\
+}
+reference {
+   type           : 2
+   datatype       : 0
+   object         : com.yrell.standup:YS Team
+}
+reference {
+   type           : 32839
+   datatype       : 1
+   value          : 2\2\
+}
+reference {
+   type           : 32839
+   datatype       : 1
+   value          : 2\2\
+}
+reference {
+   type           : 32847
+   datatype       : 1
+   value          : 0\
+}
+reference {
+   type           : 14
+   datatype       : 1
+   value          : 4\29\com.yrell.standup:YS Template\
+}
+reference {
+   type           : 32833
+   datatype       : 1
+   value          : 0\
+}
+reference {
+   type           : 32841
+   datatype       : 1
+   value          : 4\4\379;\
+}
+reference {
+   type           : 32842
+   datatype       : 1
+   value          : 2\128\
+}
+reference {
+   type           : 2
+   datatype       : 0
+   object         : com.yrell.standup:YS Template
+}
+reference {
+   type           : 32839
+   datatype       : 1
+   value          : 2\2\
+}
+reference {
+   type           : 32839
+   datatype       : 1
+   value          : 2\2\
+}
+reference {
+   type           : 32847
+   datatype       : 1
+   value          : 0\
+}
+reference {
+   type           : 14
+   datatype       : 1
+   value          : 4\28\com.yrell.standup:YS Profile\
+}
+reference {
+   type           : 32833
+   datatype       : 1
+   value          : 0\
+}
+reference {
+   type           : 32841
+   datatype       : 1
+   value          : 4\4\379;\
+}
+reference {
+   type           : 32842
+   datatype       : 1
+   value          : 2\128\
+}
+reference {
+   type           : 2
+   datatype       : 0
+   object         : com.yrell.standup:YS Profile
+}
+reference {
+   type           : 32839
+   datatype       : 1
+   value          : 2\2\
+}
+reference {
+   type           : 32839
+   datatype       : 1
+   value          : 2\2\
+}
+reference {
+   type           : 32847
+   datatype       : 1
+   value          : 0\
+}
+reference {
+   type           : 14
+   datatype       : 1
+   value          : 4\26\com.yrell.standup:YS Event\
+}
+reference {
+   type           : 32833
+   datatype       : 1
+   value          : 0\
+}
+reference {
+   type           : 32841
+   datatype       : 1
+   value          : 4\4\379;\
+}
+reference {
+   type           : 32842
+   datatype       : 1
+   value          : 2\128\
+}
+reference {
+   type           : 2
+   datatype       : 0
+   object         : com.yrell.standup:YS Event
+}
+reference {
+   type           : 32839
+   datatype       : 1
+   value          : 2\2\
+}
+reference {
+   type           : 32849
+   datatype       : 1
+   value          : 0\
+}
+reference {
+   type           : 16
+   datatype       : 1
+   value          : 4\30\com.yrell.standup:YS Dashboard\
+}
+reference {
+   type           : 32839
+   datatype       : 1
+   value          : 2\2\
+}
+reference {
+   type           : 32849
+   datatype       : 1
+   value          : 0\
+}
+reference {
+   type           : 16
+   datatype       : 1
+   value          : 4\34\com.yrell.standup:BMC Modern Shell\
+}
+end

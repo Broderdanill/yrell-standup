@@ -1,0 +1,15 @@
+test_fresh_and_repeat (__main__.Install.test_fresh_and_repeat) ... ok
+test_release_paths (__main__.Install.test_release_paths) ... ok
+test_symlink_rejected (__main__.Install.test_symlink_rejected) ... ok
+test_target_isolation (__main__.Install.test_target_isolation) ... ok
+test_unknown_sdk_rejected (__main__.Install.test_unknown_sdk_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 3.358s
+
+OK
+
+Git ignore check (isolated temporary repo):
+  generated .sdk-build ZIP ignored: PASS
+  release ZIP not ignored: PASS
+  release SHA256SUMS not ignored: PASS

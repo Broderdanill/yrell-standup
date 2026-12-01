@@ -1,0 +1,110 @@
+begin view definition
+   name           : com.yrell.standup:YS Dashboard
+   definition     : {
+   definition     :   "version": null,
+   definition     :   "lastUpdateTime": 1793780000000,
+   definition     :   "lastChangedBy": "ARSERVER",
+   definition     :   "owner": "com.yrell",
+   definition     :   "name": "com.yrell.standup:YS Dashboard",
+   definition     :   "tags": null,
+   definition     :   "description": "Yrell Standup",
+   definition     :   "overlayGroupId": "1",
+   definition     :   "scope": "BUNDLE",
+   definition     :   "internal": false,
+   definition     :   "guid": "8ea87e1f-0ed9-5a72-9b38-7a7a34af10d7",
+   definition     :   "inputParams": [],
+   definition     :   "outputParams": [],
+   definition     :   "permissions": [
+   definition     :     {
+   definition     :       "ownerId": {
+   definition     :         "value": 0,
+   definition     :         "type": "GROUP",
+   definition     :         "name": "Public"
+   definition     :       },
+   definition     :       "type": "VISIBLE"
+   definition     :     }
+   definition     :   ],
+   definition     :   "localizableStringsByComponentId": null,
+   definition     :   "overlayDescriptor": {
+   definition     :     "parentOverlayGroupId": null
+   definition     :   },
+   definition     :   "allowOverlay": false,
+   definition     :   "type": "REGULAR",
+   definition     :   "styles": null,
+   definition     :   "targetViewDefinitionName": null,
+   definition     :   "targetExtensionContainerGuid": null,
+   definition     :   "componentDefinitions": [
+   definition     :     {
+   definition     :       "resourceType": "com.bmc.arsys.rx.services.view.domain.ContainerViewComponentDefinition",
+   definition     :       "lastUpdateTime": 1793358664036,
+   definition     :       "lastChangedBy": "ARSERVER",
+   definition     :       "owner": "com.yrell",
+   definition     :       "name": "b6967c34-4bb5-5194-bc37-29e17a30feaf",
+   definition     :       "tags": null,
+   definition     :       "description": null,
+   definition     :       "overlayGroupId": "1",
+   definition     :       "internal": false,
+   definition     :       "guid": "b6967c34-4bb5-5194-bc37-29e17a30feaf",
+   definition     :       "type": "rx-container",
+   definition     :       "propertiesByName": {
+   definition     :         "availableOnDevices": "[\"desktop\",\"tablet\",\"mobile\"]",
+   definition     :         "rowWrap": "md",
+   definition     :         "columnCount": "12",
+   definition     :         "hidden": "0",
+   definition     :         "collapsible": "false",
+   definition     :         "styles": ""
+   definition     :       },
+   definition     :       "permissions": [
+   definition     :         {
+   definition     :           "ownerId": {
+   definition     :             "value": 0,
+   definition     :             "type": "GROUP",
+   definition     :             "name": "Public"
+   definition     :           },
+   definition     :           "type": "VISIBLE"
+   definition     :         }
+   definition     :       ],
+   definition     :       "layout": "{\"outlets\":[{\"name\":\"DEFAULT\",\"columns\":[{\"children\":[\"d568d258-22da-5634-ab0f-9ec9b063fe95\"]}]}]}",
+   definition     :       "componentDefinitions": [
+   definition     :         {
+   definition     :           "resourceType": "com.bmc.arsys.rx.services.view.domain.ContainerViewComponentDefinition",
+   definition     :           "lastUpdateTime": 1793358664036,
+   definition     :           "lastChangedBy": "ARSERVER",
+   definition     :           "owner": "com.yrell",
+   definition     :           "name": "Yrell Kanban Board",
+   definition     :           "tags": null,
+   definition     :           "description": "Native configured Kanban, explicit authenticated SDK save and action sinks for card navigation.",
+   definition     :           "overlayGroupId": "1",
+   definition     :           "internal": false,
+   definition     :           "guid": "d568d258-22da-5634-ab0f-9ec9b063fe95",
+   definition     :           "type": "com-yrell-standup-meeting",
+   definition     :           "propertiesByName": {
+   definition     :             "name": "Yrell Standup",
+   definition     :             "teamRecord": "com.yrell.standup:YS Team",
+   definition     :             "templateRecord": "com.yrell.standup:YS Template",
+   definition     :             "profileRecord": "com.yrell.standup:YS Profile",
+   definition     :             "eventRecord": "com.yrell.standup:YS Event",
+   definition     :             "preferredLanguage": "sv",
+   definition     :             "hidden": "0",
+   definition     :             "availableOnDevices": "[\"desktop\",\"tablet\",\"mobile\"]",
+   definition     :             "styles": ""
+   definition     :           },
+   definition     :           "permissions": [
+   definition     :             {
+   definition     :               "ownerId": {
+   definition     :                 "value": 0,
+   definition     :                 "type": "GROUP",
+   definition     :                 "name": "Public"
+   definition     :               },
+   definition     :               "type": "VISIBLE"
+   definition     :             }
+   definition     :           ],
+   definition     :           "layout": null,
+   definition     :           "componentDefinitions": []
+   definition     :         }
+   definition     :       ]
+   definition     :     }
+   definition     :   ],
+   definition     :   "layout": "{\"outlets\":[{\"name\":\"DEFAULT\",\"columns\":[{\"children\":[\"b6967c34-4bb5-5194-bc37-29e17a30feaf\"]}]}]}"
+   definition     : }
+end

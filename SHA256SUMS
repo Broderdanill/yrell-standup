@@ -1,0 +1,124 @@
+b37c3593ff10cd8c04f6b0a8420893cc7389ee4bcd9b3b9b9b22527c27292535  ./.gitattributes
+7c4d6bc5d838e0f7a79cd45c1715c4b74f9bb44be8d6ad26cfffb2f673bc3785  ./.gitignore
+08062faf0d7a2d22f5d7933c50e975dd1527034275597be7c1b3b9fd2b9d079a  ./26.2.01/.nvmrc
+e79791042f0621fe40ee5da360d719e919d0c5b789f1b29d56a3c63e213d8f18  ./26.2.01/README.md
+7927f10d19872e23100e662377615320eeaeaf4a7827cb8a7fa6429f17f423f1  ./26.2.01/app/definitions/db/container/com.yrell.standup.def
+8b135c9e3b5d76b9a69bcfa13a134f33a65208f82083bfa164f7a39bda0ff239  ./26.2.01/app/definitions/db/record/YS Event.def
+a79cba4ae19b9b142fa3f5669085bdebce466266835309665a48ecc1794e2991  ./26.2.01/app/definitions/db/record/YS Profile.data
+7e55ef028a3a51ac1b121b34655c30b2fdd4d9ef186d12af9f0a786fc2b2dc49  ./26.2.01/app/definitions/db/record/YS Profile.def
+ef5e44785423fc35af80444c42626b5afc35df0ace4edfd45e53ba343c002981  ./26.2.01/app/definitions/db/record/YS Profile.options
+84093f031a8c828165fd491446ea95740ec7605e3c1bfeaa64f0233ca68443fc  ./26.2.01/app/definitions/db/record/YS Team.data
+6e36bc9f253117271ecac7ef2bcb5b4bf0a9994145288789706dae8321d79b0d  ./26.2.01/app/definitions/db/record/YS Team.def
+842e83fee6496cdfaf326d326aa6edb965ec07f3889252c181143a9986994b50  ./26.2.01/app/definitions/db/record/YS Team.options
+ae5fd6b724dadeb3e45374031f04818884fd9db892528f5941e36213a29de00a  ./26.2.01/app/definitions/db/record/YS Template.data
+4762719e9be27a651a2f5e7ff7fff63d0586f3d60d0eca768d7560b7f4c2e0dc  ./26.2.01/app/definitions/db/record/YS Template.def
+29ea04fb7f6a0c12df965caf9ab820a73b43189f8dc89b1c90d64241d11da516  ./26.2.01/app/definitions/db/record/YS Template.options
+862b1ffb5b42e5a72b438e613b8984ea67d5ca9788aba05b0c50d0afa4e1b152  ./26.2.01/app/definitions/db/view/BMC Modern Shell.def
+96316bd449675b818e88359028f148e23ac383b8efb9aa2ac5ad8e57218c2ed9  ./26.2.01/app/definitions/db/view/YS Dashboard.def
+4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945  ./26.2.01/app/demo/YS Event.json
+1a5a5b498f589efac3fb9a073458f3c0849347d113ddab78a48366cbb5a26019  ./26.2.01/app/demo/YS Profile.json
+e6c11c03f62537aef8293a8dc60981e52cedd98987aa9aaf80f740bd73e3c5c1  ./26.2.01/app/demo/YS Team.json
+cebad61a879d99def2302d54b7d4cace4c1eba684148e4481a59c2e13b81f0d5  ./26.2.01/app/demo/YS Template.json
+8a86b33f317acfc4e4e1c1773cdbac7b00eebd0f6dceaf08a0ca57c216c4e62a  ./26.2.01/build.sh
+baf9051bee70d6739d8ec3c4f3701478d9f9716e006b31c72f35571475f26af0  ./26.2.01/config/sdk-target.txt
+1ddba79de5de650e64193386e3125dc02d2b7b9cd6152630f7290efa44765e00  ./26.2.01/deploy.sh
+913a9f7b9db367f4ace5c7260960f319453a34e7fc171b7d7f6213d9548a83e1  ./26.2.01/docs/ACCEPTANCE.md
+0b95d00d5fef12606092c060053e438c6d2d144fdef621d644e867b1a767bd5b  ./26.2.01/docs/ARCHITECTURE.md
+cd7d82306f50dc94b76ba562ee4d5a587b1949e03720558e90285251574e465d  ./26.2.01/docs/OFFLINE-TEST-RESULTS.txt
+e3618734c94712c99e618143e6ddc93739d9b7135e40cceece87047eb37fa72f  ./26.2.01/docs/RELEASE-0.8.0.md
+80c853a4abb4ef1553c65b51c7ac1b3370e8c19bd7c85038fca181cf8783ea09  ./26.2.01/doctor.sh
+5219539e0314367976a86ff691fd55df84c1da96f1e66ab6de88d13e3fb97155  ./26.2.01/library/src/shared/record-port.ts
+f3068a02341e85feb38ac0f5d65d96f8172029d715bd0c7aa36901a96d71d18c  ./26.2.01/library/src/shared/standup-core.ts
+369410bd3a3b774e2b301bec5d79422bea4bdb5b5aeec467ddca9aedcd7e9321  ./26.2.01/library/src/view-components/yrell-standup/design/yrell-standup-design.component.ts
+cf09ca5ed82bff10f91aa3f483fb1f76452195dc65d2fee8a3a82ae83b473c1b  ./26.2.01/library/src/view-components/yrell-standup/design/yrell-standup-design.model.ts
+94d27d2eaae99e96ba82b21e3fbc765118ad27ba226561c3240ba5961eb86ac7  ./26.2.01/library/src/view-components/yrell-standup/runtime/yrell-standup.component.html
+ac7e8749cc18b6964ac3dbe23d6a90c9406c07de8a570966cab38772e3a5dafa  ./26.2.01/library/src/view-components/yrell-standup/runtime/yrell-standup.component.scss
+550f56ad41916b3eb0f2de348e065c8f8c99bb50ccf69ada463ce2a79e998938  ./26.2.01/library/src/view-components/yrell-standup/runtime/yrell-standup.component.ts
+920f5c1938053b26a9b5866d53fd9a0ae022dff0e271fcb41b9931d83f8fc5a1  ./26.2.01/library/src/view-components/yrell-standup/yrell-standup-registration.module.ts
+75fc1d31e849440e8294894ee6ad7b431b6359322ebb4776fd7d88c32c614af8  ./26.2.01/library/src/view-components/yrell-standup/yrell-standup.types.ts
+78a65b90ba67b9ccfd105f168258153beec9c4c90d1fdc9a1346bbba6b7b4470  ./26.2.01/release.sh
+5958b17702e9b0a442c5b4913926c667f64ab550fb9cd36797114460a50680bc  ./26.2.01/test.sh
+e3f96ee25f1b5cdf047118947e441179739119383f6763a1ccbfd795d8edda93  ./26.2.01/tests/core.test.cjs
+d4b8d56120f35c7a62942caeaa25cb6c936a306cc966e1b88eea8d5b560ba8f9  ./26.2.01/tests/runtime.test.cjs
+a1e08f5c1727a01f65ae0bb6b0310ee0523edf191854bdafa038aa0a0eb57cb1  ./26.2.01/tests/sdk-shape-stubs.d.ts
+e8263f8d561d989f9b5f1995af2f33a80703005826feff459898a3b5861b1b8a  ./26.2.01/tests/test_definitions.py
+3938d0403288f34fbf8e42565ff286fb1112026df40e0074639fe0ddf25fc21b  ./26.2.01/tests/test_layout.py
+56504b8a0e0f788b8d6f379213538bd862e06b30527386007411500d6787c1f3  ./26.2.01/tests/test_upgrade.py
+79121ebfa4e691ebe1399f750b965caa2b92119dcd9676d5d451b345fad51e74  ./26.2.01/tools/build.sh
+331063c296629eec9532642e8d0992a4e9fb20960128c6f2c5e22cc4d9533ae5  ./26.2.01/tools/common.sh
+9a33c65cdfe1e390fea5f0c19619a0c4c435e23398b5254082547e5b3ae17fa2  ./26.2.01/tools/configure-project.py
+1effc66bf30292bf87078da1054c81c4c69591d1b12563f9a3c1b1c6a614d6d4  ./26.2.01/tools/deploy.sh
+847cbceace65f863b90dc6d42fdc335455ea6568ce78e16f4163fa9fd35c85d6  ./26.2.01/tools/doctor.sh
+2128729c26461add0aecf86cee4c38e970a455674d480f3d12955e060d46d055  ./26.2.01/tools/ensure-sdk-helix-auth.py
+a2d77437a9d614c177546c01e9980822494824911234583d48ff8a943acac517  ./26.2.01/tools/pin-aspectj.py
+b1979d7decbec9c65c494300946f033a8ccf7ef17d9c02745a05d9dd2d62cbbc  ./26.2.01/tools/pin-jest-dom.py
+c35e4fd1971fb79d0c507831ae5d8c43393d459ca92dab58763ee754a6102e0f  ./26.2.01/tools/redact-log.py
+be565911dbb0f2c2d51d426eb70f53f243bec5756fa04164956e0943d70934b3  ./26.2.01/tools/release-checksums.py
+0a716000c609132f9173a295518d28b7a35393016b1991b4ffca19de0b516027  ./26.2.01/tools/release.sh
+dda97d40d826d7aabc4565f87095c97fee9eb67cd02cd8f5d4b094999c8e1b2f  ./26.2.01/tools/sync-release.py
+7ef56e7f9951d7c91ca0c3d32f02d9c826b1677f014d675a1c38c6802a7e206d  ./26.2.01/tools/sync-sdk.mjs
+eded2e53f52ff9f7bb5a2077d9c7067b163b9fa944877f870231ddde367dcbcb  ./26.2.01/tools/test.sh
+43c3f25c669052f2598f193af533953bff93dd05f81a338b726aa6dbad170f0e  ./26.2.01/tools/verify-package.py
+08062faf0d7a2d22f5d7933c50e975dd1527034275597be7c1b3b9fd2b9d079a  ./26.3.01/.nvmrc
+d58c0474d7e1daeef829f818e10d9602a225c23aea3790066ab8e950c8ff1568  ./26.3.01/README.md
+7927f10d19872e23100e662377615320eeaeaf4a7827cb8a7fa6429f17f423f1  ./26.3.01/app/definitions/db/container/com.yrell.standup.def
+8b135c9e3b5d76b9a69bcfa13a134f33a65208f82083bfa164f7a39bda0ff239  ./26.3.01/app/definitions/db/record/YS Event.def
+a79cba4ae19b9b142fa3f5669085bdebce466266835309665a48ecc1794e2991  ./26.3.01/app/definitions/db/record/YS Profile.data
+7e55ef028a3a51ac1b121b34655c30b2fdd4d9ef186d12af9f0a786fc2b2dc49  ./26.3.01/app/definitions/db/record/YS Profile.def
+ef5e44785423fc35af80444c42626b5afc35df0ace4edfd45e53ba343c002981  ./26.3.01/app/definitions/db/record/YS Profile.options
+84093f031a8c828165fd491446ea95740ec7605e3c1bfeaa64f0233ca68443fc  ./26.3.01/app/definitions/db/record/YS Team.data
+6e36bc9f253117271ecac7ef2bcb5b4bf0a9994145288789706dae8321d79b0d  ./26.3.01/app/definitions/db/record/YS Team.def
+842e83fee6496cdfaf326d326aa6edb965ec07f3889252c181143a9986994b50  ./26.3.01/app/definitions/db/record/YS Team.options
+ae5fd6b724dadeb3e45374031f04818884fd9db892528f5941e36213a29de00a  ./26.3.01/app/definitions/db/record/YS Template.data
+4762719e9be27a651a2f5e7ff7fff63d0586f3d60d0eca768d7560b7f4c2e0dc  ./26.3.01/app/definitions/db/record/YS Template.def
+29ea04fb7f6a0c12df965caf9ab820a73b43189f8dc89b1c90d64241d11da516  ./26.3.01/app/definitions/db/record/YS Template.options
+862b1ffb5b42e5a72b438e613b8984ea67d5ca9788aba05b0c50d0afa4e1b152  ./26.3.01/app/definitions/db/view/BMC Modern Shell.def
+96316bd449675b818e88359028f148e23ac383b8efb9aa2ac5ad8e57218c2ed9  ./26.3.01/app/definitions/db/view/YS Dashboard.def
+4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945  ./26.3.01/app/demo/YS Event.json
+1a5a5b498f589efac3fb9a073458f3c0849347d113ddab78a48366cbb5a26019  ./26.3.01/app/demo/YS Profile.json
+e6c11c03f62537aef8293a8dc60981e52cedd98987aa9aaf80f740bd73e3c5c1  ./26.3.01/app/demo/YS Team.json
+cebad61a879d99def2302d54b7d4cace4c1eba684148e4481a59c2e13b81f0d5  ./26.3.01/app/demo/YS Template.json
+8a86b33f317acfc4e4e1c1773cdbac7b00eebd0f6dceaf08a0ca57c216c4e62a  ./26.3.01/build.sh
+e6657e0909149414fd8ffbd5c86964be38e14e39e620571706110cab5a8c38dd  ./26.3.01/config/sdk-target.txt
+1ddba79de5de650e64193386e3125dc02d2b7b9cd6152630f7290efa44765e00  ./26.3.01/deploy.sh
+913a9f7b9db367f4ace5c7260960f319453a34e7fc171b7d7f6213d9548a83e1  ./26.3.01/docs/ACCEPTANCE.md
+0b95d00d5fef12606092c060053e438c6d2d144fdef621d644e867b1a767bd5b  ./26.3.01/docs/ARCHITECTURE.md
+17c4d683e43353b6caad521f4db2c3d799afbe63e9b4987c380ba063cfda2c3e  ./26.3.01/docs/OFFLINE-TEST-RESULTS.txt
+e3618734c94712c99e618143e6ddc93739d9b7135e40cceece87047eb37fa72f  ./26.3.01/docs/RELEASE-0.8.0.md
+80c853a4abb4ef1553c65b51c7ac1b3370e8c19bd7c85038fca181cf8783ea09  ./26.3.01/doctor.sh
+5219539e0314367976a86ff691fd55df84c1da96f1e66ab6de88d13e3fb97155  ./26.3.01/library/src/shared/record-port.ts
+f3068a02341e85feb38ac0f5d65d96f8172029d715bd0c7aa36901a96d71d18c  ./26.3.01/library/src/shared/standup-core.ts
+369410bd3a3b774e2b301bec5d79422bea4bdb5b5aeec467ddca9aedcd7e9321  ./26.3.01/library/src/view-components/yrell-standup/design/yrell-standup-design.component.ts
+cf09ca5ed82bff10f91aa3f483fb1f76452195dc65d2fee8a3a82ae83b473c1b  ./26.3.01/library/src/view-components/yrell-standup/design/yrell-standup-design.model.ts
+94d27d2eaae99e96ba82b21e3fbc765118ad27ba226561c3240ba5961eb86ac7  ./26.3.01/library/src/view-components/yrell-standup/runtime/yrell-standup.component.html
+ac7e8749cc18b6964ac3dbe23d6a90c9406c07de8a570966cab38772e3a5dafa  ./26.3.01/library/src/view-components/yrell-standup/runtime/yrell-standup.component.scss
+550f56ad41916b3eb0f2de348e065c8f8c99bb50ccf69ada463ce2a79e998938  ./26.3.01/library/src/view-components/yrell-standup/runtime/yrell-standup.component.ts
+920f5c1938053b26a9b5866d53fd9a0ae022dff0e271fcb41b9931d83f8fc5a1  ./26.3.01/library/src/view-components/yrell-standup/yrell-standup-registration.module.ts
+75fc1d31e849440e8294894ee6ad7b431b6359322ebb4776fd7d88c32c614af8  ./26.3.01/library/src/view-components/yrell-standup/yrell-standup.types.ts
+78a65b90ba67b9ccfd105f168258153beec9c4c90d1fdc9a1346bbba6b7b4470  ./26.3.01/release.sh
+5958b17702e9b0a442c5b4913926c667f64ab550fb9cd36797114460a50680bc  ./26.3.01/test.sh
+e3f96ee25f1b5cdf047118947e441179739119383f6763a1ccbfd795d8edda93  ./26.3.01/tests/core.test.cjs
+d4b8d56120f35c7a62942caeaa25cb6c936a306cc966e1b88eea8d5b560ba8f9  ./26.3.01/tests/runtime.test.cjs
+a1e08f5c1727a01f65ae0bb6b0310ee0523edf191854bdafa038aa0a0eb57cb1  ./26.3.01/tests/sdk-shape-stubs.d.ts
+e8263f8d561d989f9b5f1995af2f33a80703005826feff459898a3b5861b1b8a  ./26.3.01/tests/test_definitions.py
+3938d0403288f34fbf8e42565ff286fb1112026df40e0074639fe0ddf25fc21b  ./26.3.01/tests/test_layout.py
+56504b8a0e0f788b8d6f379213538bd862e06b30527386007411500d6787c1f3  ./26.3.01/tests/test_upgrade.py
+79121ebfa4e691ebe1399f750b965caa2b92119dcd9676d5d451b345fad51e74  ./26.3.01/tools/build.sh
+331063c296629eec9532642e8d0992a4e9fb20960128c6f2c5e22cc4d9533ae5  ./26.3.01/tools/common.sh
+9a33c65cdfe1e390fea5f0c19619a0c4c435e23398b5254082547e5b3ae17fa2  ./26.3.01/tools/configure-project.py
+1effc66bf30292bf87078da1054c81c4c69591d1b12563f9a3c1b1c6a614d6d4  ./26.3.01/tools/deploy.sh
+847cbceace65f863b90dc6d42fdc335455ea6568ce78e16f4163fa9fd35c85d6  ./26.3.01/tools/doctor.sh
+2128729c26461add0aecf86cee4c38e970a455674d480f3d12955e060d46d055  ./26.3.01/tools/ensure-sdk-helix-auth.py
+a2d77437a9d614c177546c01e9980822494824911234583d48ff8a943acac517  ./26.3.01/tools/pin-aspectj.py
+b1979d7decbec9c65c494300946f033a8ccf7ef17d9c02745a05d9dd2d62cbbc  ./26.3.01/tools/pin-jest-dom.py
+c35e4fd1971fb79d0c507831ae5d8c43393d459ca92dab58763ee754a6102e0f  ./26.3.01/tools/redact-log.py
+be565911dbb0f2c2d51d426eb70f53f243bec5756fa04164956e0943d70934b3  ./26.3.01/tools/release-checksums.py
+0a716000c609132f9173a295518d28b7a35393016b1991b4ffca19de0b516027  ./26.3.01/tools/release.sh
+dda97d40d826d7aabc4565f87095c97fee9eb67cd02cd8f5d4b094999c8e1b2f  ./26.3.01/tools/sync-release.py
+7ef56e7f9951d7c91ca0c3d32f02d9c826b1677f014d675a1c38c6802a7e206d  ./26.3.01/tools/sync-sdk.mjs
+42586cc03b5873d73925e56f5febb7a12b29026c73dc6750c9c536c41081f4fb  ./26.3.01/tools/test.sh
+43c3f25c669052f2598f193af533953bff93dd05f81a338b726aa6dbad170f0e  ./26.3.01/tools/verify-package.py
+a2740282ea09b126cde3bdae0c6f627e2da6f392da3622708a6a6d4f1821b16a  ./INSTALL-TEST-RESULTS.txt
+acc9880c4a48fac0bfeab6dee36bcb2b281d6834de9271487e18c9cfea0acab4  ./README.md
+098d4b796690c968889fe1ed3527623ab9c54418f375f008a3870ad674bb86ce  ./install.py
+10d17dc2dda5850b9cc11cc43df23ae629b98e4a26a2de4085e211dd7487a777  ./test-install.py
